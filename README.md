@@ -32,8 +32,3 @@ services.AddGeoapify(apiKey) // Injects the IGeoapifyClient
         .AddStorageUpdaterService() // Injects the StorageUpdaterService that'll check for updates to addresses
         .AddAddressChangedHandler<MyHandler>(); // Inject a handler to be invoked whenever an address is updated by the StorageUpdaterService
 ```
-
-# Documentation
-
-Auto generated documentation via [DocFx](https://github.com/dotnet/docfx) is available
-here: https://steffenskov.github.io/Geoapify.SDK/
